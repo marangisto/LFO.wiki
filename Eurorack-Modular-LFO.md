@@ -1,6 +1,6 @@
 A low-frequency oscillator based on an ATTiny84 running off a 20MHz crystal.
 
-![](https://github.com/marangisto/LFO/blob/master/Front.png)
+![](https://github.com/marangisto/LFO/blob/master/render-rev-b.png)
 
 Feature summary:
 
@@ -13,10 +13,6 @@ Feature summary:
 * Sync input
 
 Digital inputs and outputs are 0V low and +5V high.
-
-![](https://github.com/marangisto/LFO/blob/master/Back.png)
-![](https://github.com/marangisto/LFO/blob/master/Transparent.png)
-
 
 
 
